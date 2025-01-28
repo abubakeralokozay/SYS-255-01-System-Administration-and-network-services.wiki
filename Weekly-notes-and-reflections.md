@@ -49,6 +49,33 @@ Then type: wks01-yourfirstname
 Check “firstname” to your real first name.
  you should be able to access the admin user.
 ```
+Then connect the VM to the internet by setting up the Internet Protocol Version 4- properties
+* Control Panel
+* Network and sharing
+* Ethernet0
+* Properties
+
+Ip Address  10.0.5.100
+subnet mask 255.255.255.0
+Default Gateway 10.0.5.2
+preferred DNS server 10.0.5.2
+
+fw01 gui configuration
+You may have noticed that your Windows 10 system is not connected to the internet, so we will need to adjust our firewall (fw01) to make this happen.  Navigate to fw01's IP LAN IP address (bypass any certificate warning).
+
+The following are screens where you need to change the default.
+Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+System Wizard: General Information
+Hostname: fw1-yourfirstname
+Domain: yourfirstname.local
+Primary DNS: 8.8.8.8
+Secondary DNS: 1.1.1.1
+System Wizard:  Configure WAN Interface
+RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+System / User Manager:  Set Root Password
+Up to you. If you set it, then you need to remember it!
+
+
 
 
 
