@@ -1,0 +1,1 @@
+first we added the features to the ad and installed the dhcp, after that configured the time and range of the dhcp based on instructions.
